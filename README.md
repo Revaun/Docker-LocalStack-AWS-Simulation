@@ -33,16 +33,21 @@ cd docker-localstack-demo
 
 ---
 
-2. **Pull LocalStack Image
+2. **Pull LocalStack Image**
+
 docker pull localstack/localstack
 
-3. **Run LocalStack Container
+
+3. **Run LocalStack Container**
+
 docker run -d -p 4566:4566 -p 4571:4571 localstack/localstack
 
-4. **Configure AWS CLI Profile
-aws configure --profile localstack
-Use dummy credentials (e.g., test / test).
 
+4. **Configure AWS CLI Profile**
+
+aws configure --profile localstack
+
+Use dummy credentials (e.g., `test / test`).
 
 ---
 
