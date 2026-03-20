@@ -31,21 +31,23 @@ It highlights **DevOps readiness, cloud security awareness, and cost‑free AWS 
 git clone https://github.com/Revaun/Docker-LocalStack-AWS-Simulation.git docker-localstack-demo
 cd docker-localstack-demo
 
+---
 
-Pull LocalStack Image
+2. **Pull LocalStack Image
 docker pull localstack/localstack
 
-Run LocalStack Container
+3. **Run LocalStack Container
 docker run -d -p 4566:4566 -p 4571:4571 localstack/localstack
 
-Configure AWS CLI Profile
+4. **Configure AWS CLI Profile
 aws configure --profile localstack
 Use dummy credentials (e.g., test / test).
 
+
 ---
 
-🔄 Demo Workflow
-🐳 Docker Setup
+
+## 🔄 Demo Workflow
 
 ### 🐳 Docker Setup
 ![Docker Container Running](Snapshots/docker-container-running.png)  
@@ -63,7 +65,6 @@ Use dummy credentials (e.g., test / test).
 ---
 
 ### 🗄️ DynamoDB Simulation
-
 ![DynamoDB Table Created](Snapshots/dynamodb-table-created.png)  
 *New DynamoDB table created.*
 
@@ -76,7 +77,6 @@ Use dummy credentials (e.g., test / test).
 ---
 
 ### ⚡ Lambda Simulation
-
 ![Lambda Function Code](Snapshots/lambda-function-code.png)  
 *Lambda function code sample.*
 
@@ -112,5 +112,3 @@ All proof images are stored in the `Snapshots` folder:
 - Extend demo to simulate other AWS services (CloudWatch, IAM).  
 - Add CI/CD pipeline integration with LocalStack for automated testing.  
 - Showcase snapshots and README polish across all demos.  
-
----
