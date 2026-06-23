@@ -1,5 +1,7 @@
 # 🚀 Docker + LocalStack AWS Simulation
 
+![Project Banner](Snapshots/Docker%20+%20LocalStack%20AWS%20Simulation.png)
+
 📖 **Overview**  
 This project demonstrates how to safely simulate AWS services locally using Docker and LocalStack.  
 It highlights DevOps readiness, cloud security awareness, and cost‑free AWS experimentation.
