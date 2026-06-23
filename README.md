@@ -1,92 +1,60 @@
 # 🚀 Docker + LocalStack AWS Simulation
 
-![Project Banner](Snapshots/Docker%20+%20LocalStack%20AWS%20Simulation.png)  
-*Project banner showcasing the simulation environment.*
-
----
-
-## 📖 Overview
-This project demonstrates how to safely **simulate AWS services locally** using Docker and LocalStack.  
-It highlights **DevOps readiness, cloud security awareness, and cost‑free AWS experimentation**.
-
----
-
-## 📑 Table of Contents
-- [Setup Instructions](#-setup-instructions)  
-- [Demo Workflow](#-demo-workflow)  
-  - [Docker Setup](#-docker-setup)  
-  - [S3 Simulation](#-s3-simulation)  
-  - [DynamoDB Simulation](#-dynamodb-simulation)  
-  - [Lambda Simulation](#-lambda-simulation)  
-- [Snapshots Gallery](#-snapshots-gallery)  
-- [Notes](#-notes)  
-- [Next Steps](#-next-steps)  
+📖 **Overview**  
+This project demonstrates how to safely simulate AWS services locally using Docker and LocalStack.  
+It highlights DevOps readiness, cloud security awareness, and cost‑free AWS experimentation.
 
 ---
 
 ## ⚙️ Setup Instructions
 
-```markdown
-1. **Clone Repository**
-```bash
-git clone https://github.com/Revaun/Docker-LocalStack-AWS-Simulation.git docker-localstack-demo
-cd docker-localstack-demo
+1. Clone Repository  
+   git clone https://github.com/Revaun/Docker-LocalStack-AWS-Simulation.git docker-localstack-demo  
+   cd docker-localstack-demo  
 
+2. Pull LocalStack Image  
+   docker pull localstack/localstack  
 
-Pull LocalStack Image
-docker pull localstack/localstack
+3. Run LocalStack Container  
+   docker run -d -p 4566:4566 -p 4571:4571 localstack/localstack  
 
-Run LocalStack Container
-docker run -d -p 4566:4566 -p 4571:4571 localstack/localstack
+4. Configure AWS CLI Profile  
+   aws configure --profile localstack  
+   (Use dummy credentials like `test/test`)
 
-Configure AWS CLI Profile
-aws configure --profile localstack
+---
 
 ## 🔄 Demo Workflow
 
-### 🐳 Docker Setup
-![Docker Container Running](Snapshots/docker-container-running.png)  
-*Docker container successfully running LocalStack.*
+🐳 **Docker Setup**  
+Snapshots/docker-container-running.png → Docker container successfully running LocalStack.
 
----
+📦 **S3 Simulation**  
+Snapshots/s3-file-upload.png → File uploaded to simulated S3 bucket.  
+Snapshots/Hello LocalStack file.PNG → Verification of uploaded file content.
 
-### 📦 S3 Simulation
-![S3 File Upload](Snapshots/s3-file-upload.png)  
-*File uploaded to simulated S3 bucket.*  
-![Hello LocalStack File](Snapshots/Hello%20LocalStack%20file.PNG)  
-*Verification of uploaded file content.*
+🗄️ **DynamoDB Simulation**  
+Snapshots/dynamodb-table-created.png → New DynamoDB table created in LocalStack.  
+Snapshots/DynamoDB DemoTable.PNG → Demo table structure displayed.  
+Snapshots/dynamodb-item-inserted.png → Item successfully inserted into DynamoDB table.
 
----
-
-### 🗄️ DynamoDB Simulation
-![DynamoDB Table Created](Snapshots/dynamodb-table-created.png)  
-*New DynamoDB table created in LocalStack.*  
-![DynamoDB Demo Table](Snapshots/DynamoDB%20DemoTable.PNG)  
-*Demo table structure displayed.*  
-![Item Inserted](Snapshots/dynamodb-item-inserted.png)  
-*Item successfully inserted into DynamoDB table.*
-
----
-
-### ⚡ Lambda Simulation
-![Lambda Function Code](Snapshots/lambda-function-code.png)  
-*Lambda function code prepared for deployment.*  
-![Lambda Invoked Success](Snapshots/lambda-invoked-success.png)  
-*Lambda function invoked successfully with expected output.*
+⚡ **Lambda Simulation**  
+Snapshots/lambda-function-code.png → Lambda function code prepared for deployment.  
+Snapshots/lambda-invoked-success.png → Lambda function invoked successfully with expected output.
 
 ---
 
 ## 📸 Snapshots Gallery
-All proof images are stored in the `Snapshots` folder and displayed above for transparency.
+All proof images are stored in the `Snapshots` folder and referenced above.
 
 ---
 
 ## 📝 Notes
-- **Safe Simulation**: No real AWS keys or billing charges.  
-- **DevOps Ready**: Docker + LocalStack integration.  
-- **Security Hygiene**: Dummy credentials clearly documented.  
-- **Proof Driven**: Snapshot evidence of each step for transparency.  
-- **Windows Quirk**: Ensure `lambda_function.py` is at the root of the zip to avoid “null bytes” errors.
+- Safe Simulation: No real AWS keys or billing charges.  
+- DevOps Ready: Docker + LocalStack integration.  
+- Security Hygiene: Dummy credentials clearly documented.  
+- Proof Driven: Snapshot evidence of each step for transparency.  
+- Windows Quirk: Ensure `lambda_function.py` is at the root of the zip to avoid “null bytes” errors.
 
 ---
 
