@@ -26,6 +26,7 @@ It highlights **DevOps readiness, cloud security awareness, and cost‑free AWS 
 
 ## ⚙️ Setup Instructions
 
+```markdown
 1. **Clone Repository**
 ```bash
 git clone https://github.com/Revaun/Docker-LocalStack-AWS-Simulation.git docker-localstack-demo
