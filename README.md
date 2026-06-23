@@ -9,17 +9,25 @@ It highlights DevOps readiness, cloud security awareness, and cost‑free AWS ex
 ## ⚙️ Setup Instructions
 
 1. Clone Repository  
-   git clone https://github.com/Revaun/Docker-LocalStack-AWS-Simulation.git docker-localstack-demo  
-   cd docker-localstack-demo  
+   ```bash
+   git clone https://github.com/Revaun/Docker-LocalStack-AWS-Simulation.git docker-localstack-demo
+   cd docker-localstack-demo
+   ```
 
 2. Pull LocalStack Image  
-   docker pull localstack/localstack  
+   ```bash
+   docker pull localstack/localstack
+   ```
 
 3. Run LocalStack Container  
-   docker run -d -p 4566:4566 -p 4571:4571 localstack/localstack  
+   ```bash
+   docker run -d -p 4566:4566 -p 4571:4571 localstack/localstack
+   ```
 
 4. Configure AWS CLI Profile  
-   aws configure --profile localstack  
+   ```bash
+   aws configure --profile localstack
+   ```
    (Use dummy credentials like `test/test`)
 
 ---
@@ -27,25 +35,33 @@ It highlights DevOps readiness, cloud security awareness, and cost‑free AWS ex
 ## 🔄 Demo Workflow
 
 🐳 **Docker Setup**  
-Snapshots/docker-container-running.png → Docker container successfully running LocalStack.
+![Docker Container Running](Snapshots/docker-container-running.png)  
+*Docker container successfully running LocalStack.*
 
 📦 **S3 Simulation**  
-Snapshots/s3-file-upload.png → File uploaded to simulated S3 bucket.  
-Snapshots/Hello LocalStack file.PNG → Verification of uploaded file content.
+![S3 File Upload](Snapshots/s3-file-upload.png)  
+*File uploaded to simulated S3 bucket.*  
+![Hello LocalStack File](Snapshots/Hello%20LocalStack%20file.PNG)  
+*Verification of uploaded file content.*
 
 🗄️ **DynamoDB Simulation**  
-Snapshots/dynamodb-table-created.png → New DynamoDB table created in LocalStack.  
-Snapshots/DynamoDB DemoTable.PNG → Demo table structure displayed.  
-Snapshots/dynamodb-item-inserted.png → Item successfully inserted into DynamoDB table.
+![DynamoDB Table Created](Snapshots/dynamodb-table-created.png)  
+*New DynamoDB table created in LocalStack.*  
+![DynamoDB Demo Table](Snapshots/DynamoDB%20DemoTable.PNG)  
+*Demo table structure displayed.*  
+![Item Inserted](Snapshots/dynamodb-item-inserted.png)  
+*Item successfully inserted into DynamoDB table.*
 
 ⚡ **Lambda Simulation**  
-Snapshots/lambda-function-code.png → Lambda function code prepared for deployment.  
-Snapshots/lambda-invoked-success.png → Lambda function invoked successfully with expected output.
+![Lambda Function Code](Snapshots/lambda-function-code.png)  
+*Lambda function code prepared for deployment.*  
+![Lambda Invoked Success](Snapshots/lambda-invoked-success.png)  
+*Lambda function invoked successfully with expected output.*
 
 ---
 
 ## 📸 Snapshots Gallery
-All proof images are stored in the `Snapshots` folder and referenced above.
+All proof images are stored in the `Snapshots` folder and displayed above.
 
 ---
 
